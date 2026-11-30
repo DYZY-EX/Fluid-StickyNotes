@@ -1,6 +1,6 @@
 # 行云便签
 
-一款 Windows 本地便签工具。原生 **WinUI 3 + .NET 8** 实现，按 Windows 11 桌面体验设计，不联网、不上传，笔记始终保存在自己电脑上。
+一款 Windows 本地便签工具。原生 **WinUI 3 + .NET 10**（Windows App SDK 2.7）实现，按 Windows 11 桌面体验设计，不联网、不上传，笔记始终保存在自己电脑上。
 
 > 像纸一样随手，又像数据库一样不会丢。
 
@@ -104,7 +104,7 @@
 
 - Windows 10 1809（build 17763）及以上；推荐 Windows 11（云母 / 亚克力材质需要 Windows 11）
 - 64 位系统（纯 x64，无 32 位版本）
-- 无需安装 .NET 或 Windows App SDK，程序自带运行时
+- 无需安装 .NET 或 Windows App SDK：**.NET 10** 运行时与 **Windows App SDK 2.7** 已随程序打包，解压即用
 
 ### 安装包（推荐）
 
